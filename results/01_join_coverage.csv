@@ -1,0 +1,9 @@
+borough,trips,pct_of_trips,revenue_musd,avg_fare_usd
+Manhattan,9827113,87.76,217.01,22.08
+Queens,965059,8.62,58.89,61.03
+Brooklyn,306011,2.73,8.25,26.95
+Bronx,70406,0.63,2.11,30.03
+Unknown,23298,0.21,0.66,28.26
+N/A,4093,0.04,0.37,89.24
+EWR,1056,0.01,0.1,95.71
+Staten Island,990,0.01,0.04,38.89

@@ -1,0 +1,26 @@
+borough,zone,trips,revenue_musd,revenue_rank_overall,rank_in_borough,pct_of_all_revenue,cumulative_pct
+Queens,JFK Airport,433506,31.41,1,1,10.93,10.9
+Queens,LaGuardia Airport,282861,19.09,2,2,6.64,17.6
+Manhattan,Midtown Center,513560,12.16,3,1,4.23,21.8
+Manhattan,Upper East Side South,491957,9.68,4,2,3.37,25.2
+Manhattan,Times Sq/Theatre District,377216,9.67,5,3,3.36,28.5
+Manhattan,Upper East Side North,456758,9.16,6,4,3.19,31.7
+Manhattan,Penn Station/Madison Sq West,365697,8.46,7,5,2.94,34.7
+Manhattan,Midtown East,360560,8.32,8,6,2.89,37.6
+Manhattan,Lincoln Square East,332387,7.01,9,7,2.44,40.0
+Manhattan,Midtown North,296976,6.99,10,8,2.43,42.4
+Manhattan,East Chelsea,295456,6.97,11,9,2.42,44.8
+Manhattan,Murray Hill,303493,6.72,12,10,2.34,47.2
+Manhattan,Union Sq,312841,6.66,13,11,2.32,49.5
+Manhattan,East Village,288532,6.14,14,12,2.14,51.6
+Manhattan,Upper West Side South,295396,6.11,15,13,2.13,53.8
+Manhattan,Clinton East,271982,6.01,16,14,2.09,55.9
+Manhattan,West Village,262690,5.63,17,15,1.96,57.8
+Manhattan,Midtown South,244916,5.54,18,16,1.93,59.7
+Manhattan,Lenox Hill East,223446,4.88,19,17,1.7,61.4
+Manhattan,Lenox Hill West,249011,4.87,20,18,1.69,63.1
+Manhattan,Gramercy,222338,4.7,21,19,1.63,64.8
+Manhattan,West Chelsea/Hudson Yards,206223,4.68,22,20,1.63,66.4
+Manhattan,Upper West Side North,210360,4.29,23,21,1.49,67.9
+Manhattan,Yorkville West,207778,4.13,24,22,1.44,69.3
+Manhattan,Sutton Place/Turtle Bay North,179768,3.88,25,23,1.35,70.7

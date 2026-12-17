@@ -1,0 +1,21 @@
+zone,borough,pickup_hour,trips,revenue_musd,revenue_per_trip
+JFK Airport,Queens,16,33457,2.721,81.34
+JFK Airport,Queens,15,30164,2.344,77.71
+JFK Airport,Queens,17,29261,2.325,79.47
+JFK Airport,Queens,19,30534,2.3,75.33
+JFK Airport,Queens,20,30149,2.157,71.53
+JFK Airport,Queens,21,30070,2.113,70.26
+JFK Airport,Queens,18,26309,2.013,76.5
+JFK Airport,Queens,22,28373,1.998,70.43
+JFK Airport,Queens,14,25510,1.956,76.67
+LaGuardia Airport,Queens,12,15375,1.87,121.65
+JFK Airport,Queens,23,25058,1.69,67.43
+LaGuardia Airport,Queens,14,22071,1.461,66.2
+LaGuardia Airport,Queens,15,20573,1.349,65.59
+JFK Airport,Queens,13,17876,1.335,74.7
+Midtown Center,Manhattan,17,48084,1.315,27.35
+LaGuardia Airport,Queens,16,19388,1.291,66.6
+LaGuardia Airport,Queens,17,17779,1.167,65.61
+JFK Airport,Queens,12,15673,1.163,74.22
+Midtown Center,Manhattan,18,49945,1.16,23.22
+JFK Airport,Queens,0,17003,1.148,67.53
