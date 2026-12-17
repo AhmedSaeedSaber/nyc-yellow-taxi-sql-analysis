@@ -1,0 +1,9 @@
+fault,rows_affected,pct
+negative total_amount,186902,1.67
+negative fare_amount,535497,4.78
+zero or negative distance,294386,2.63
+dropoff before pickup,29495,0.26
+missing passenger_count,2263749,20.22
+pickup outside the quarter,25,0.0
+missing zone id,0,0.0
+clean rows (all rules pass),8619767,76.98

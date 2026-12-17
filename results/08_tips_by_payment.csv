@@ -1,0 +1,26 @@
+payment,part_of_day,trips,tips_usd,tip_pct_of_fare
+0 flex fare,day 10-15,294125,233558.0,4.0
+0 flex fare,evening 16-19,482431,200463.0,2.1
+0 flex fare,morning 06-09,274000,164566.0,2.9
+0 flex fare,night 20-23,573308,148601.0,1.4
+0 flex fare,overnight 00-05,286652,92244.0,1.6
+1 credit card,day 10-15,2449697,10135358.0,22.1
+1 credit card,evening 16-19,2070482,8805563.0,24.0
+1 credit card,morning 06-09,886697,3361047.0,21.0
+1 credit card,night 20-23,1552025,6619392.0,23.3
+1 credit card,overnight 00-05,525558,2127000.0,21.5
+2 cash,day 10-15,434472,90.0,0.0
+2 cash,evening 16-19,271674,59.0,0.0
+2 cash,morning 06-09,131293,17.0,0.0
+2 cash,night 20-23,182190,73.0,0.0
+2 cash,overnight 00-05,70044,9.0,0.0
+3 no charge,day 10-15,16303,460.0,0.2
+3 no charge,evening 16-19,12790,64.0,0.0
+3 no charge,morning 06-09,5108,56.0,0.1
+3 no charge,night 20-23,9235,28.0,0.0
+3 no charge,overnight 00-05,4742,1.0,0.0
+4 dispute,day 10-15,36154,422.0,0.0
+4 dispute,evening 16-19,36082,349.0,0.0
+4 dispute,morning 06-09,10453,282.0,0.1
+4 dispute,night 20-23,28217,434.0,0.1
+4 dispute,overnight 00-05,14304,319.0,0.1
