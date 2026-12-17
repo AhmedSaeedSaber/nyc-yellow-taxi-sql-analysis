@@ -44,3 +44,5 @@ python run_queries.py    # writes every answer to results/
 `fetch_data.py` skips files it already has, so the download happens once. `taxi.db` and `data/*.parquet` are ignored by git; the CSVs in `results/` are committed so the numbers can be read without running anything.
 
 **Files.** `sql/` the eight queries, `results/` their output, `load.py` the load, `run_queries.py` the runner, `EXPLAINER.ar.md` a short Arabic walkthrough for talking about this in an interview.
+
+**Arabic walkthrough:** [`EXPLAINER.ar.md`](EXPLAINER.ar.md) - the same project explained in Arabic, with the three questions an interviewer asks (what was the question, what I did, what I would do differently) and my answers to each.
