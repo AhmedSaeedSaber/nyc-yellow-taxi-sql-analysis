@@ -1,0 +1,4 @@
+data/*.parquet
+taxi.db
+__pycache__/
+.venv/
